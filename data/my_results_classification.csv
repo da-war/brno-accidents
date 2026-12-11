@@ -1,0 +1,6 @@
+model,cv_f1,accuracy,precision,recall,f1,roc_auc,missed,false_alarm
+"SVM RBF (C=10, g=0.01)",0.792,0.896,0.826,0.781,0.803,0.952,412,309
+Decision tree (pruned),0.782,0.884,0.778,0.799,0.788,0.939,378,428
+Logistic regression,0.778,0.886,0.818,0.744,0.779,0.952,481,311
+"k-NN (k=21, 30 features)",0.772,0.865,0.706,0.858,0.775,0.931,267,671
+Naive Bayes (157 cols),0.731,0.83,0.634,0.88,0.737,0.923,226,955
